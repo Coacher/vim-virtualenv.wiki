@@ -1,0 +1,71 @@
+This table shows the availability of features relevant to vim-virtualenv in popular tools:
+
+<table>
+  <thead>
+    <tr>
+      <th>Tool</th>
+      <th>Central location of environments</th>
+      <th>Project support</th>
+      <th>Manage environments separately from projects</th>
+      <th>Environments nested in projects</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>venv</td>
+      <td>NO</td>
+      <td>NO</td>
+      <td>N/A</td>
+      <td>N/A</td>
+    </tr>
+    <tr>
+      <td>virtualenv</td>
+      <td>NO</td>
+      <td>NO</td>
+      <td>N/A</td>
+      <td>N/A</td>
+    </tr>
+    <tr>
+      <td>virtualenvwrapper</td>
+      <td>YES</td>
+      <td>YES</td>
+      <td>YES</td>
+      <td>NO</td>
+    </tr>
+    <tr>
+      <td>pipenv</td>
+      <td>OPTIONAL</td>
+      <td>YES</td>
+      <td>NO</td>
+      <td>OPTIONAL</td>
+    </tr>
+    <tr>
+      <td>poetry</td>
+      <td>OPTIONAL</td>
+      <td>YES</td>
+      <td>NO</td>
+      <td>OPTIONAL</td>
+    </tr>
+    <tr>
+      <td>pyenv-virtualenv</td>
+      <td>YES</td>
+      <td>YES</td>
+      <td>YES</td>
+      <td>NO</td>
+    </tr>
+    <tr>
+      <td>tox</td>
+      <td>NO</td>
+      <td>YES</td>
+      <td>NO</td>
+      <td>YES</td>
+    </tr>
+    <tr>
+      <td>uv</td>
+      <td>NO</td>
+      <td>YES</td>
+      <td>NO</td>
+      <td>YES</td>
+    </tr>
+  </tbody>
+</table>
